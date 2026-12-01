@@ -1,2 +1,24 @@
 # cybersecurity-homelab
-Sanitised documentation, threat models, reports, journal
+
+## Project roadmap
+
+**2 of 10 milestones complete (20%)**  
+`██::::::::`
+
+**Next milestone:** 3 — Development infrastructure
+
+| # | Milestone | Your status |
+|---|---|---|
+| 1 | **Home lab preparation** | **Complete.** You backed up your files, replaced Windows with Debian 13, booted from internal storage, and verified administrator access. |
+| 2 | **Secure server foundation** | **Complete.** Verified private SSH access after reboot, tested access restrictions, ran an unattended-update dry run, and restored the firewall and SSH configuration files from a checksum-verified backup. |
+| 3 | Development infrastructure | Planned. Set up the private app repository, development environment, database, and configuration management. |
+| 4 | Academic assistant MVP | Planned. Build login, courses, document uploads, source-referenced notes, and confirmed academic deadlines. |
+| 5 | Application expansion | Planned. Add flashcards, practice exams, reminders, progress tracking, and adaptive study plans. |
+| 6 | Application security | Planned. Verify user isolation, authentication, upload handling, API controls, and AI data boundaries. |
+| 7 | Controlled security assessment | Planned. Assess the private application with synthetic data, document findings, remediate, and retest. |
+| 8 | Defensive security operations | Planned. Practise log investigation, detection, incident response, and recovery. |
+| 9 | DevSecOps and governance | Planned. Add CI checks, dependency and secret scanning, risk tracking, and audit evidence. |
+| 10 | Professional portfolio | Planned as the final deliverable. Your installation and access tests already provide material for the first case study. |
+
+
+I am a CyberSecurity Engineering student at Taltech. I am building this lab reposity to get hands-on experience, and I am using it for documentation of my progress. 
