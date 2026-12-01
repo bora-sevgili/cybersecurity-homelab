@@ -57,3 +57,4 @@ I created A private reposity for small FastAPI application backedby SQLite. The 
 | Look up `/courses/REBUILD101` in the fresh clone on port `8001` | `200 OK` with the stored course title `Fresh clone test`. |
 | Look up `/courses/LAB101` in the fresh clone on port `8001` | `404 Not Found` with `{"detail":"Course not found"}`. The rebuild used its own database. |
 | Request `/courses/LAB101` on port `8000` after stopping the original server | `curl: (7) Failed to connect`. The server had stopped before it could process the request. |
+| Look up `/courses/LAB101` after restarting the original app | `200 OK` with `Synthetic Study Skills`, confirming the original course remained in SQLite after restart. |
