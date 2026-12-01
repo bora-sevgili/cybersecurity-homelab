@@ -46,7 +46,3 @@ I replaced Windows on my 2nd Laptop with Debian 13 and set it up as a developmen
 | Connect to TCP port 22 on the Debian device's public Wi-Fi IPv4 address | The connection failed from the tested Asus. |
 | Run an unattended-upgrade simulation | Debian security updates were eligible. No packages needed upgrading during the test. |
 | Restore the firewall and SSH configuration files on the Laptop | The backup archive’s SHA-256 hash matched, and both files were extracted and checked. |
-
-
-### Current limitations
-Samsung’s internal drive is unencrypted. During the network checks, the dorm interface had no global IPv6 address, so direct IPv6 reachability remains untested.
